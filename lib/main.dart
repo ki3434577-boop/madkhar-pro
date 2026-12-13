@@ -1,8 +1,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:sqflite/sqflite.dart';
-import 'package:path/path.dart' hide Context;
-
+import 'package:path/path.dart' hide Context, context;
 void main() { runApp(const MadkharApp()); }
 
 class MadkharApp extends StatelessWidget {
