@@ -9,7 +9,7 @@ jobs:
         with:
           flutter-version: '3.24.0'
           channel: 'stable'
-      - run: flutter create --platforms=android,web .
+      - run: flutter create --project-name madkhar_pro --platforms=android,web .
       - run: flutter pub get
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
